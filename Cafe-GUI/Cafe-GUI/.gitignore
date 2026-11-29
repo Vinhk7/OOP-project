@@ -1,0 +1,15 @@
+# Java/Maven generated files
+target/
+*.class
+
+# IDE configuration (each teammate has their own)
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
